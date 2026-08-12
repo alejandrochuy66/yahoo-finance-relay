@@ -1,0 +1,2 @@
+# Este proyecto no usa paquetes externos: solo librería estándar de Python.
+# Este archivo existe únicamente para que Render.com detecte el proyecto como Python.

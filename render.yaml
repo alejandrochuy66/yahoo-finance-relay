@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: yahoo-finance-relay
+    env: python
+    plan: free
+    buildCommand: "echo 'sin dependencias externas'"
+    startCommand: "python Yahoo_Finance_Relay.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
